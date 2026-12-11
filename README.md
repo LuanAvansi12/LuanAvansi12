@@ -1,5 +1,7 @@
 ![Luan Avansi — Software & AI Engineer](./banner.svg)
 
+<p align="center"><img src="./stack.svg" width="640" alt="Java, Spring Boot, Python, Angular, TypeScript, Node.js, PostgreSQL e AWS"></p>
+
 ## Sobre mim
 
 Sou engenheiro de software e de IA. Desenvolvo aplicações de ponta a ponta, da arquitetura do backend à interface que chega ao usuário.
@@ -11,6 +13,8 @@ Também desenvolvo aplicativos desktop e combino engenharia de prompts e modelos
 ## Projetos em destaque
 
 ### Influencer Studio · DarkProjectTikTok
+
+<img src="./studio.svg" width="220" alt="Python, FastAPI, Angular, Tauri e SQLite">
 
 **IA generativa para afiliados do TikTok Shop**
 
@@ -25,6 +29,8 @@ Desenvolvi a interface em Angular e a API em Python com FastAPI. O SQLite organi
 ---
 
 ### MeuFPS
+
+<img src="./meufps.svg" width="88" alt="C# e .NET">
 
 Aplicativo para monitorar o desempenho do Windows em jogos, revisar ajustes e restaurar configurações.
 
