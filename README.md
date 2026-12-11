@@ -1,4 +1,4 @@
-![Luan Avansi — Software & AI Engineer | Java, Spring Boot, Python, Angular, TypeScript, Node.js, PostgreSQL e AWS](./tokyo/shibuya.svg?v=082a01a)
+![Luan Avansi — Software & AI Engineer | Java, Spring Boot, Python, Angular, TypeScript, Node.js, PostgreSQL e AWS](./tokyo/night.svg)
 
 ## ![Sobre mim](./tokyo/sobre.svg)
 
