@@ -2,11 +2,11 @@
 
 ## ![Sobre mim](./tokyo/sobre.svg)
 
-Sou engenheiro de software e de IA. Desenvolvo aplicações de ponta a ponta, da arquitetura do backend à interface que chega ao usuário.
-
-Com **Java, Spring Boot e Python**, construo APIs, sistemas sob medida, plataformas SaaS e automações. Trabalho com Angular, TypeScript, Node.js, PostgreSQL e AWS em projetos que vão de aplicações web a rotinas de processamento assíncrono.
-
-Também desenvolvo aplicativos desktop e combino engenharia de prompts e modelos de IA generativa para criar imagens e vídeos.
+<picture>
+  <source media="(max-width: 540px)" srcset="./tokyo/bio-340.svg">
+  <source media="(max-width: 767px), (min-width: 768px) and (max-width: 1080px)" srcset="./tokyo/bio-525.svg">
+  <img width="100%" src="./tokyo/bio-840.svg" alt="Sou engenheiro de software e de IA. Desenvolvo aplicações de ponta a ponta, da arquitetura do backend à interface que chega ao usuário. Com Java, Spring Boot e Python, construo APIs, sistemas sob medida, plataformas SaaS e automações. Trabalho com Angular, TypeScript, Node.js, PostgreSQL e AWS em projetos que vão de aplicações web a rotinas de processamento assíncrono. Também desenvolvo aplicativos desktop e combino engenharia de prompts e modelos de IA generativa para criar imagens e vídeos.">
+</picture>
 
 ## ![Projetos em destaque](./tokyo/projetos.svg)
 
