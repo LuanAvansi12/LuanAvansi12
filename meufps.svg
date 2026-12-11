@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="82" viewBox="0 0 160 82"><!-- Skill Icons https://github.com/tandpfun/skill-icons
+MIT License
+
+Copyright (c) 2022 tandpfun
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+ --><style>@keyframes lift{0%,28%,100%{transform:translateY(0)}14%{transform:translateY(-6px)}}@media (prefers-reduced-motion:no-preference){.icon{animation:lift 5s ease-in-out infinite}}</style><g transform="translate(12 13)"><g class="icon" style="animation-delay:0s"><svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#953CAD" rx="60"/><path fill="#fff" d="M195.436 100.668V114.142H208.91V100.668H215.647V114.142H229.12V120.879H215.647V134.352H229.12V141.089H215.647V154.563H208.91V141.089H195.436V154.563H188.699V141.089H175.226V134.352H188.699V120.879H175.226V114.142H188.699V100.668H195.436ZM208.91 120.879H195.436V134.352H208.91V120.879Z"/><path fill="#fff" d="M122.001 33C157.144 33 187.828 52.0863 204.262 80.4561L204.102 80.183L162.753 103.991C154.607 90.1977 139.672 80.8892 122.54 80.6975L122.001 80.6945C95.875 80.6945 74.6945 101.874 74.6945 127.999C74.6945 136.543 76.9723 144.552 80.9335 151.469C89.0876 165.704 104.416 175.306 122.001 175.306C139.693 175.306 155.109 165.582 163.222 151.195L163.025 151.54L204.311 175.458C188.057 203.588 157.794 222.615 123.059 222.994L122.001 223C86.746 223 55.9753 203.796 39.582 175.276C31.5791 161.353 27 145.212 27 127.999C27 75.5334 69.5323 33 122.001 33Z"/></svg></g></g><g transform="translate(92 13)"><g class="icon" style="animation-delay:0.25s"><svg xmlns="http://www.w3.org/2000/svg" width="56" height="56" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#512BD4" rx="60"/><path fill="#fff" d="M24.0522 168.943C21.8155 168.943 19.9143 168.212 18.3486 166.749C16.7829 165.248 16 163.466 16 161.402C16 159.301 16.7829 157.5 18.3486 155.999C19.9143 154.499 21.8155 153.748 24.0522 153.748C26.3262 153.748 28.246 154.499 29.8118 155.999C31.4147 157.5 32.2162 159.301 32.2162 161.402C32.2162 163.466 31.4147 165.248 29.8118 166.749C28.246 168.212 26.3262 168.943 24.0522 168.943Z"/><path fill="#fff" d="M113.467 167.705H98.9285L60.625 108.387C59.6558 106.886 58.8539 105.328 58.2205 103.715H57.8848C58.1831 105.441 58.3322 109.137 58.3322 114.802V167.705H45.4707V87H60.96L97.9781 144.912C99.5439 147.314 100.55 148.964 100.998 149.865H101.221C100.849 147.726 100.662 144.106 100.662 139.002V87H113.467V167.705Z"/><path fill="#fff" d="M176.098 167.705H131.084V87H174.309V98.3688H144.393V121.218H171.961V132.53H144.393V156.393H176.098V167.705Z"/><path fill="#fff" d="M240.071 98.3688H217.033V167.705H203.724V98.3688H180.742V87H240.071V98.3688Z"/></svg></g></g></svg>
