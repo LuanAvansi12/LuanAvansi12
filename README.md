@@ -12,18 +12,20 @@
 
 ### ![Influencer Studio · DarkProjectTikTok](./tokyo/dark-title.svg)
 
-**IA generativa para afiliados do TikTok Shop**
-
-Meu principal projeto pessoal é uma plataforma desktop em desenvolvimento para que afiliados possam transformar fotos de produtos em vídeos promocionais sem precisar aparecer diante da câmera.
-
-O afiliado escolhe um personagem virtual, adiciona referências do produto e descreve a cena. O aplicativo já permite gerar e aprovar a imagem-base. A geração de vídeo está em fase experimental.
-
-Desenvolvi a interface em Angular e a API em Python com FastAPI. O SQLite organiza personagens, produtos e rascunhos, e o ComfyUI executa modelos de IA localmente.
+<picture>
+  <source media="(max-width: 540px)" srcset="./tokyo/studio-340.svg">
+  <source media="(max-width: 1080px)" srcset="./tokyo/studio-525.svg">
+  <img width="100%" src="./tokyo/studio-840.svg" alt="IA generativa para afiliados do TikTok Shop Meu principal projeto pessoal é uma plataforma desktop em desenvolvimento para que afiliados possam transformar fotos de produtos em vídeos promocionais sem precisar aparecer diante da câmera. O afiliado escolhe um personagem virtual, adiciona referências do produto e descreve a cena. O aplicativo já permite gerar e aprovar a imagem-base. A geração de vídeo está em fase experimental. Desenvolvi a interface em Angular e a API em Python com FastAPI. O SQLite organiza personagens, produtos e rascunhos, e o ComfyUI executa modelos de IA localmente.">
+</picture>
 
 ![Python · FastAPI · Angular · Tauri · SQLite · ComfyUI](./tokyo/dark-tech.svg)
 
 ### ![MeuFPS](./tokyo/fps-title.svg)
 
-Aplicativo para monitorar o desempenho do Windows em jogos, revisar ajustes e restaurar configurações.
+<picture>
+  <source media="(max-width: 540px)" srcset="./tokyo/fps-340.svg">
+  <source media="(max-width: 1080px)" srcset="./tokyo/fps-525.svg">
+  <img width="100%" src="./tokyo/fps-840.svg" alt="Aplicativo para monitorar o desempenho do Windows em jogos, revisar ajustes e restaurar configurações.">
+</picture>
 
 ![C# · .NET 8 · WPF](./tokyo/fps-tech.svg)
