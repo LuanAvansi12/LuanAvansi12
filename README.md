@@ -1,8 +1,6 @@
-![Luan Avansi — Software & AI Engineer](./banner.svg)
+![Luan Avansi — Software & AI Engineer | Java, Spring Boot, Python, Angular, TypeScript, Node.js, PostgreSQL e AWS](./tokyo/shibuya.svg)
 
-<p align="center"><img src="./stack.svg" width="640" alt="Java, Spring Boot, Python, Angular, TypeScript, Node.js, PostgreSQL e AWS"></p>
-
-## Sobre mim
+## ![Sobre mim](./tokyo/sobre.svg)
 
 Sou engenheiro de software e de IA. Desenvolvo aplicações de ponta a ponta, da arquitetura do backend à interface que chega ao usuário.
 
@@ -10,11 +8,9 @@ Com **Java, Spring Boot e Python**, construo APIs, sistemas sob medida, platafor
 
 Também desenvolvo aplicativos desktop e combino engenharia de prompts e modelos de IA generativa para criar imagens e vídeos.
 
-## Projetos em destaque
+## ![Projetos em destaque](./tokyo/projetos.svg)
 
-### Influencer Studio · DarkProjectTikTok
-
-<img src="./studio.svg" width="220" alt="Python, FastAPI, Angular, Tauri e SQLite">
+### ![Influencer Studio · DarkProjectTikTok](./tokyo/dark-title.svg)
 
 **IA generativa para afiliados do TikTok Shop**
 
@@ -24,14 +20,10 @@ O afiliado escolhe um personagem virtual, adiciona referências do produto e des
 
 Desenvolvi a interface em Angular e a API em Python com FastAPI. O SQLite organiza personagens, produtos e rascunhos, e o ComfyUI executa modelos de IA localmente.
 
-`Python` `FastAPI` `Angular` `Tauri` `SQLite` `ComfyUI`
+![Python · FastAPI · Angular · Tauri · SQLite · ComfyUI](./tokyo/dark-tech.svg)
 
----
-
-### MeuFPS
-
-<img src="./meufps.svg" width="88" alt="C# e .NET">
+### ![MeuFPS](./tokyo/fps-title.svg)
 
 Aplicativo para monitorar o desempenho do Windows em jogos, revisar ajustes e restaurar configurações.
 
-`C#` `.NET 8` `WPF`
+![C# · .NET 8 · WPF](./tokyo/fps-tech.svg)
